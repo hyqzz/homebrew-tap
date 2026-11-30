@@ -1,8 +1,8 @@
 class Isslow < Formula
   desc "Terminal system monitor for CPU/GPU clocks, temperatures and throttling"
   homepage "https://github.com/hyqzz/isSlow"
-  url "https://github.com/hyqzz/isSlow/releases/download/v3.3.0/isslow-v3.3.0-linux-x86_64.tar.gz"
-  sha256 "7bd409fdd762cd1c3b81a0ede904467bcd5f02d3a44dcfec26aae314d0b471a8"
+  url "https://github.com/hyqzz/isSlow/releases/download/v3.3.1/isslow-v3.3.1-linux-x86_64.tar.gz"
+  sha256 "5f5d3978efc261be6c47293eb734c0e4144bee538218ac6260ec7998612ebd5d"
   license "MIT"
 
   depends_on :linux
