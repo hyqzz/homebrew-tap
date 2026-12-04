@@ -1,8 +1,8 @@
 class Isslow < Formula
   desc "Terminal monitor for comparing load, real clocks, temperatures and processes"
   homepage "https://github.com/hyqzz/isSlow"
-  url "https://github.com/hyqzz/isSlow/releases/download/v3.3.1/isslow-v3.3.1-linux-x86_64.tar.gz"
-  sha256 "5f5d3978efc261be6c47293eb734c0e4144bee538218ac6260ec7998612ebd5d"
+  url "https://github.com/hyqzz/isSlow/releases/download/v3.3.2/isslow-v3.3.2-linux-x86_64.tar.gz"
+  sha256 "5d638d9417de2f67d95671aa279e808eef1dd8b10c998e5e1816e706407d9ece"
   license "MIT"
 
   depends_on :linux
